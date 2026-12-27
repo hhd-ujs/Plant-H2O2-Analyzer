@@ -1,0 +1,134 @@
+/* v1.5.0: one phone-first interface at every window width. */
+body.minimal-ui{background:#f7f8f7;color:#20352c}
+.minimal-ui .header,.minimal-ui main{max-width:1120px}
+.minimal-ui .header{padding:20px 28px 12px;min-height:84px}
+.minimal-ui .brand{align-items:center;gap:12px;flex-wrap:nowrap}
+.analyzer-icon{display:block;object-fit:contain;flex-shrink:0;width:48px;height:48px;background:white;border-radius:50%}
+.brand-name{display:flex;flex-direction:column;min-width:0}
+#university-name{font-size:10px;letter-spacing:1px;color:#6c7b71;line-height:1.5}
+.minimal-ui h1{font-size:22px;letter-spacing:-.65px;color:#183f31;line-height:1.3}
+.minimal-ui .header-tools{align-self:center}
+.minimal-ui #open-help{border:1px solid #e0e7e1;background:white;border-radius:50%;width:44px;height:44px;justify-content:center;font-size:15px}
+.minimal-ui main{padding:0 28px 24px}
+.minimal-ui .analysis-modes{width:360px;max-width:100%;margin:0 0 22px;background:#e9eeea;padding:4px;border-radius:12px}
+.minimal-ui .analysis-modes button{font-size:13px;min-height:38px;padding:6px 12px}
+.minimal-ui .workspace{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,1fr);gap:36px;align-items:start}
+.minimal-ui .editor-card{grid-column:1;grid-row:1;display:flex;min-width:0}
+.minimal-ui .summary-pane{grid-column:2;grid-row:1;min-width:0;padding-top:18px;position:relative}
+.minimal-ui #analysis-state{position:static;max-width:none;text-align:left;font-size:11px;color:#7c887f;margin-bottom:13px}
+.minimal-ui .editor-toolbar,.minimal-ui .more-tools{display:none}
+.minimal-ui .preview-wrap{border-radius:14px;background:#e9eeea;margin:0}
+.minimal-ui #preview{height:420px}
+.minimal-ui #empty-preview{color:#718277;gap:10px;pointer-events:none}
+.minimal-ui #empty-preview>span,.minimal-ui #empty-preview>strong,.minimal-ui #empty-preview>p{display:none}
+#empty-import{pointer-events:auto;min-height:48px;padding:12px 24px;background:white;color:#126653;box-shadow:0 1px 6px #173d2b08;border:1px solid #dce6df}
+#empty-import::before{content:'＋';font-size:20px;margin-right:10px;font-weight:400}
+.photo-actions{display:flex;gap:10px;align-items:center;min-height:58px;padding:8px 0}
+.photo-actions>button{font-size:12px;font-weight:500;min-height:40px;padding:8px 12px;background:white;border:1px solid #dde5df;border-radius:9px}
+.photo-actions #import{margin-right:auto;color:#126653;font-weight:600}
+.minimal-ui .mean,.minimal-ui .concentration{text-align:left;padding:0}
+.minimal-ui .mean>span:first-child,.minimal-ui .concentration>span{font-size:12px;color:#68796e;min-height:0}
+.minimal-ui #mean-value{font-size:66px;line-height:1.2;letter-spacing:-2px;text-align:left;margin:5px 0 10px}
+.minimal-ui .concentration>div{justify-content:flex-start;gap:8px;flex-wrap:nowrap}
+.minimal-ui .concentration output{font-size:62px;letter-spacing:-1.7px;line-height:1.2;min-width:0}
+.minimal-ui .concentration>div>span{font-size:18px;flex-shrink:0}
+.minimal-ui .metrics{display:none}
+.minimal-ui .quant-gray-grid{margin:20px 0 14px;text-align:left;gap:12px}
+.minimal-ui .quant-gray-grid>div+div{border-left:0}
+.minimal-ui .quant-gray-grid span{font-size:10px}
+.minimal-ui .quant-gray-grid output{font-size:24px;line-height:1.5;color:#253e31;font-weight:500}
+.minimal-ui #quant-state{font-size:11px;text-align:left;margin:6px 0;line-height:1.5}
+.minimal-ui #quant-state[data-state=needPair]{color:#7a867d;background:transparent;padding:0}
+.minimal-ui .calibration-row{margin-top:14px;padding:8px 0;border-top:1px solid #e0e7e1;gap:10px}
+.minimal-ui .calibration-row #curve-brief{font-size:11px;max-width:72%}
+.minimal-ui .calibration-row #open-calibration{font-size:12px}
+.minimal-ui .pair-grid{gap:6px;margin-bottom:10px;background:#e9eeea;border-radius:9px;padding:3px}
+.minimal-ui .pair-card>button:not([hidden]){border:0;border-radius:7px;min-height:36px;padding:6px 10px;font-size:12px}
+.minimal-ui .pair-card.active-slot>button:not([hidden]){background:white;color:#126653}
+.minimal-ui .slot-state{font-size:11px}
+.minimal-ui .action-bar{padding:16px 0 0;border:0;max-width:360px;margin:0 0 0 auto}
+.minimal-ui .action-bar #calculate{min-height:48px;font-size:14px}
+.minimal-ui .action-bar .dock-copy{background:#e8efea;border-radius:10px}
+.minimal-ui .settings-sheet{background:#fff;border-radius:18px;max-width:480px}
+.settings-tools{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 16px}
+.settings-tools>button{background:#f1f5f2;min-height:44px;font-size:13px;padding:9px 12px;text-align:left}
+.settings-language{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:13px}
+.language-choices{display:flex;gap:4px;padding:3px;background:#f1f5f2;border-radius:11px}
+.language-choices>button{min-width:76px;min-height:44px;margin:0;padding:8px 12px;border:0;border-radius:8px;background:transparent;color:#40594f;font-size:14px}
+.language-choices>button[aria-pressed="true"]{background:#126653;color:white;font-weight:600}
+.language-choices>button:focus-visible{outline:2px solid #126653;outline-offset:2px}
+.settings-gestures{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;margin:4px 0 12px}
+.settings-gestures .gesture-modes>button{flex:1}
+.settings-gestures .view-controls{margin-top:6px}
+.settings-version{font-size:11px;color:var(--muted);margin:12px 0 0}
+.settings-version .version{display:inline;font-size:11px}
+.minimal-ui .settings-sheet #help-gestures{font-size:11px}
+.minimal-ui #pwa-notice{margin-bottom:8px}
+@media(min-width:0px){
+ .minimal-ui .header,.minimal-ui main{max-width:430px}
+ .minimal-ui .header{padding:calc(12px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));min-height:70px}
+ .analyzer-icon{width:38px;height:38px}.minimal-ui .brand{gap:9px}.minimal-ui h1{font-size:17px;letter-spacing:-.5px}
+ #university-name{font-size:9px;letter-spacing:.7px}.minimal-ui #open-help{width:38px;height:38px;min-width:38px;min-height:38px}
+ .minimal-ui main{padding:0 max(16px,env(safe-area-inset-right)) calc(82px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+ .minimal-ui .analysis-modes{width:100%;margin:0 0 14px}.minimal-ui .analysis-modes button{min-height:34px;font-size:12px}
+ .minimal-ui .workspace{display:flex;gap:0}.minimal-ui .summary-pane{order:0;width:100%;padding:0 0 10px}.minimal-ui .editor-card{order:1;width:100%}
+ .minimal-ui #analysis-state{position:absolute;right:0;top:1px;max-width:44%;margin:0;text-align:right;font-size:10px}
+ .minimal-ui #mean-value{font-size:49px;line-height:1.12;margin:2px 0 3px}.minimal-ui .mean>span:first-child,.minimal-ui .concentration>span{font-size:11px}
+ .minimal-ui .concentration output{font-size:45px;line-height:1.1}.minimal-ui .concentration>div>span{font-size:15px}
+ .minimal-ui .quant-gray-grid{margin:8px 0 0;gap:10px}.minimal-ui .quant-gray-grid output{font-size:20px;line-height:1.35}
+ .minimal-ui #quant-state{margin:4px 0;font-size:10px}.minimal-ui .calibration-row{margin-top:6px;min-height:34px;padding:0}
+ .minimal-ui .calibration-row #curve-brief,.minimal-ui .calibration-row #open-calibration{min-height:34px;padding:5px 0;font-size:10px}
+ .minimal-ui #preview,.minimal-ui:not(.has-photo) #preview{height:var(--preview-height,300px);min-height:150px}
+ .minimal-ui .photo-actions{min-height:52px;padding:7px 0;gap:7px}.photo-actions>button{min-height:38px;padding:7px 10px;font-size:11px}
+ .minimal-ui .action-bar{position:fixed;width:100%;max-width:430px;left:50%;right:auto;transform:translateX(-50%);margin:0;padding:10px max(16px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:#f7f8f7f7;border-top:1px solid #e0e7e1}
+ .minimal-ui .action-bar #calculate{min-height:46px}.minimal-ui .action-bar .dock-copy{height:46px}
+ .minimal-ui .warning{font-size:11px;padding:7px 9px}.minimal-ui .pair-grid{margin-bottom:8px}
+}
+@media(max-width:359px){.minimal-ui h1{font-size:14px}.analyzer-icon{width:34px;height:34px}.minimal-ui .brand{gap:6px}.minimal-ui #open-help{width:34px;height:34px;min-width:34px}.minimal-ui .quant-gray-grid output{font-size:18px}}
+@media(max-height:599px) and (max-width:740px){.minimal-ui #preview{height:220px}.minimal-ui .action-bar{position:sticky;left:auto;right:auto;transform:none}.minimal-ui main{padding-bottom:16px}}
+
+/* Concentration-first phone layout; single-image mode is temporarily hidden. */
+.minimal-ui .analysis-modes{display:none}
+.minimal-ui .summary-pane{padding:10px 0 16px}
+.minimal-ui .concentration>span{font-size:13px;line-height:1.5}
+.minimal-ui .concentration output{font-size:68px;letter-spacing:-2px;line-height:1.15}
+.minimal-ui .concentration>div>span{font-size:21px;padding-bottom:6px}
+.minimal-ui .quant-gray-grid{margin-top:12px;padding-top:10px;border-top:1px solid #e0e7e1}
+.minimal-ui #help-sheet .calibration-row{width:100%;margin:0 0 12px;padding:8px 0;min-height:48px;border-top:0;border-bottom:1px solid #e0e7e1}
+.minimal-ui #help-sheet .calibration-row #curve-brief{font-size:11px;line-height:1.5}
+.minimal-ui #help-sheet .calibration-row #open-calibration{font-size:12px;min-height:44px;padding:8px 0 8px 8px}
+.minimal-ui #preview,.minimal-ui:not(.has-photo) #preview{height:var(--preview-height,260px);min-height:150px;max-height:285px}
+@media(max-width:359px){.minimal-ui .concentration output{font-size:56px}.minimal-ui .concentration>div>span{font-size:18px}}
+
+/* Measured Blank/Sample circles: presentation only, never analysis input. */
+.minimal-ui .pair-comparison{order:1;width:100%;padding:12px 0 0}
+.comparison-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.comparison-item{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%;min-width:0;background:transparent;padding:10px 0;color:#244536;border-radius:12px}
+.comparison-item>span{font-size:12px;font-weight:600}
+.comparison-item canvas{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:50%}
+.comparison-item output{font-size:23px;font-weight:550;line-height:1.2;font-variant-numeric:tabular-nums}
+.comparison-item:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+#comparison-hint{margin:20px 0 0;text-align:center;font-size:11px;color:var(--muted)}
+.minimal-ui.comparison-mode .editor-card,.minimal-ui.comparison-mode #calculate{display:none}
+.minimal-ui .action-bar #compare-edit{flex:1;min-width:0;min-height:46px;font-size:14px}
+
+.minimal-ui .analyzer-icon{width:44px;height:44px;border-radius:23%;object-fit:contain;background:transparent}
+.minimal-ui #university-name{font-size:10px;letter-spacing:.5px}
+@media(max-width:359px){.minimal-ui .analyzer-icon{width:38px;height:38px}}
+
+/* RGB is a channel readout, independent of the existing grayscale calibration. */
+.minimal-ui.rgb-mode #quant-results,.minimal-ui.rgb-mode .result-card{display:none}
+#rgb-title{font-size:16px;font-weight:600;margin:0 0 4px;color:#183f31}
+#rgb-hint,#rgb-state{font-size:10px;margin:4px 0;line-height:1.5}
+.rgb-table{margin:12px 0 8px;border-top:1px solid #e0e7e1}
+.rgb-table>div{display:grid;grid-template-columns:1fr repeat(3,minmax(0,1fr));gap:6px;align-items:center;padding:7px 0;text-align:right}
+.rgb-table>div>div,.rgb-table-heading>span:first-child{text-align:left}
+.rgb-table-heading{font-size:11px;color:#68796e}
+.rgb-table>div>div>span{font-size:12px;font-weight:600}
+.rgb-table small{display:block;font-size:9px;color:#7c887f;margin-top:2px}
+.rgb-table output{font-size:20px;font-weight:550;font-variant-numeric:tabular-nums;letter-spacing:-.5px}
+.rgb-mode .comparison-item output{font-size:15px;white-space:pre-line;line-height:1.6;text-align:left}
+@media(max-width:359px){.rgb-table output{font-size:17px}}
+#radius-controls{margin:10px 0;line-height:1.5}
+#radius-summary{white-space:pre-line;color:#075c46;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:6px}
+#radius-controls #auto-roi-apply{width:100%;min-height:44px;margin:9px 0 3px}

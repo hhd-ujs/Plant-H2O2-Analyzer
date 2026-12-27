@@ -1,0 +1,19 @@
+{
+  "name": "plant-h2o2-analyzer",
+  "private": true,
+  "version": "1.7.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite --configLoader native --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build --configLoader native",
+    "preview": "vite preview --configLoader native --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "8.3.3"
+  },
+  "description": "Mobile image analysis for hydrogel colorimetry"
+}
